@@ -1,0 +1,65 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.exe
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Dataset folders
+datasets/
+data/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+runs/
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+tmp/
+temp/
+
+# Large outputs
+outputs/
+results/
+
+# Kaggle
+kaggle.json
